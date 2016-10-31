@@ -4,7 +4,7 @@ How to set up github on Windows
 
 ![github command line for windows](https://github.com/JeanBilheux/python_101/blob/master/screenshots/github_cml_windows.png)
 
-![step2 of installing github cml](https://github.com/JeanBilheux/python_101/tree/master/screenshots)
+![step2 of installing github cml](https://github.com/JeanBilheux/python_101/blob/master/screenshots/cml_github_2.png)
 
 2. Start the github terminal
 ![git launcher](https://github.com/JeanBilheux/python_101/blob/master/screenshots/git_back_launcher.png)
