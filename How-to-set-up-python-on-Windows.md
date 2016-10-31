@@ -10,3 +10,28 @@
 
 - Once the download completed, double click the *.exe file and follow the instructions
 ![Anaconda installed](https://github.com/JeanBilheux/python_101/blob/master/screenshots/Anaconda_3.png)
+
+2. Create a python environment
+
+- Start a terminal session by typing the following command in the search box 
+![prompt](https://github.com/JeanBilheux/python_101/blob/master/screenshots/prompt.png)
+
+- Create your python 3.5 environment. Feel free to pick a good environment name, I will call it *py35*
+
+ > conda create -n py35 python=3.5 pandas numpy matplotlib pyqt
+![environment](https://github.com/JeanBilheux/python_101/blob/master/screenshots/create_environment.png)
+
+Press **Y** to accept the installation and be patient as the various packages, and their dependencies are installed. 
+
+- Once the installation of the new python environment is completed, the terminal tells you how to activate this new environment.
+![environment_completed (https://github.com/JeanBilheux/python_101/blob/master/screenshots/environment_completed.png)
+
+ > source activate py35
+
+3. You can now check your installation by starting the **jupyter notebook**
+
+ > jupyter notebook
+
+![jupyter test](https://github.com/JeanBilheux/python_101/blob/master/screenshots/jupyter.png)
+
+
