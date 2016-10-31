@@ -34,4 +34,23 @@ Press **Y** to accept the installation and be patient as the various packages, a
 
 ![jupyter test](https://github.com/JeanBilheux/python_101/blob/master/screenshots/jupyter.png)
 
+4. Test your system
+
+> start any of the notebook available
+
+The top right corner should indicate the python environment your created (**py35**). If it does not (like in the following case)
+
+![wrong kernel](https://github.com/JeanBilheux/python_101/blob/master/screenshots/wrong_kernel.png)
+
+Change the kernel by going to
+
+> Kernel > Change Kernel > Python [conda env:py35]
+
+![how to change kernel](https://github.com/JeanBilheux/python_101/blob/master/screenshots/change_kernel.png)
+
+Then the right kernel should be correctly listed in the top right corner
+
+![Right corner](https://github.com/JeanBilheux/python_101/blob/master/screenshots/right_kernel.png)
+
+
 
