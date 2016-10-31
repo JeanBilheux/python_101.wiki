@@ -15,8 +15,17 @@ How to set up github on Windows
 
 4. Clone a git hub repository. For this example, we are going to clone the following repository (https://github.com/JeanBilheux/ResonanceImaging)
 
+First, make sure you are at the right location where you want your repository to be cloned (copied) on your hard drive
+> cd ~/          # to move to *home* folder
+> mkdir git      # create *git* folder
+> cd git         # move inside *git* folder
+
 > git clone https://github.com/JeanBilheux/ResonanceImaging
 
+5. To "play" with that new repository via a notebook
+> jupyter notebook 
+
+![jupyter in action](https://github.com/JeanBilheux/python_101/blob/master/screenshots/jupyter%20in%20action.png)
 
 
 
