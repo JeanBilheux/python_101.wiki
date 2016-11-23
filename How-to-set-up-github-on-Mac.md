@@ -16,4 +16,4 @@ In a terminal session, go to the location where you can to copy the repository (
 
 and this is it. 
 
-Just go inside the new folder created (IPTS_Vulcan) and then, after being sure you are in the right python environment (see 
+Just go inside the new folder created (IPTS_Vulcan) and then, after being sure you are in the right python environment (see [how to set up environment explain here](https://github.com/JeanBilheux/python_101/wiki/How-to-set-up-python-on-Mac)  )
