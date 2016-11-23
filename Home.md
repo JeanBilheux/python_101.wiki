@@ -6,4 +6,4 @@
 **How to import the notebooks from github server**
 
 * [Windows](https://github.com/JeanBilheux/python_101/wiki/How-to-set-up-github-on-Windows)
-* [Mac]()
+* [Mac](https://github.com/JeanBilheux/python_101/wiki/How-to-set-up-github-on-Mac)
