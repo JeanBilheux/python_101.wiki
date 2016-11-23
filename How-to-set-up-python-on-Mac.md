@@ -19,6 +19,7 @@
 - Create your python 3.5 environment. Feel free to pick a good environment name, I will call it *my_environmnet*
 
  > conda create -n my_environment python=3.5 pandas numpy matplotlib pyqt pillow jupyter
+
 ![python environment](https://github.com/JeanBilheux/python_101/blob/master/screenshots/terminal_env_osx.png)
 
 Press **Y** to accept the installation and be patient as the various packages, and their dependencies are installed. 
